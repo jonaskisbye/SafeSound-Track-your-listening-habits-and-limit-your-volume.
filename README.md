@@ -22,10 +22,6 @@ and set volume limits.
 3. Move SafeSound to your Applications folder.
 4. Launch SafeSound and click Start in the menu bar.
 
-## Automatic Updates
-
-SafeSound supports automatic updates.
-
 ## Beta
 
 SafeSound is currently in beta.
